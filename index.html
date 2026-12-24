@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shadows at the Table</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="shell">
+<header><div class="eyebrow">A SOCIAL DEDUCTION GAME</div><h1>Shadows <span>at the Table</span></h1><p class="sub">Trust is fragile. Every vote matters.</p></header>
+<section id="entry" class="panel">
+<h2>Gather your players</h2><label>Your name<input id="name" maxlength="24" placeholder="Enter your name"></label>
+<div class="actions"><button id="create">Create a room</button><div class="join"><input id="code" maxlength="4" placeholder="ROOM CODE"><button id="join">Join room</button></div></div>
+<p id="entryError" class="error"></p>
+</section>
+<section id="game" class="hidden">
+<div class="roombar panel"><div><small>ROOM CODE</small><strong id="roomCode"></strong></div><button class="secondary" id="copy">Copy invite code</button></div>
+<div class="columns">
+<section class="panel"><div class="sectionhead"><h2>Players</h2><span id="phase" class="pill">Lobby</span></div><ul id="players"></ul><div id="hostActions"></div><div id="roleCard" class="role hidden"></div></section>
+<section class="panel"><h2>Table chat</h2><div id="messages" class="messages"></div><form id="chatForm"><input id="message" maxlength="240" placeholder="Say something..." autocomplete="off"><button>Send</button></form></section>
+</div><p id="gameError" class="error"></p>
+</section>
+<footer>Made for friends, bluffers, and brave detectives.</footer>
+</main><script src="/socket.io/socket.io.js"></script><script src="/app.js"></script></body></html>

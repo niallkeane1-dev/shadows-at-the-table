@@ -1,0 +1,9 @@
+{
+  "name": "shadows-at-the-table",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A social deduction party game",
+  "scripts": {"start": "node server.js", "dev": "node server.js"},
+  "engines": {"node": ">=18"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
